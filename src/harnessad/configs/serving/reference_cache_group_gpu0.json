@@ -1,0 +1,23 @@
+{
+  "activation": "new_detection_execution_only",
+  "allocation": "on_demand_gpu_then_ram",
+  "approximate_search": false,
+  "clear_on_group_end": true,
+  "cpu_reserve_bytes": 8589934592,
+  "device": "cuda:0",
+  "max_cache_bytes": 8589934592,
+  "max_cpu_cache_bytes": 68719476736,
+  "max_pending_searches": 128,
+  "partition": "fixed_equal_by_member_count",
+  "physical_gpu_index": 0,
+  "precision": "float32",
+  "protocol": "group_gpu_ram_reference_cache_v1",
+  "query_block": 1024,
+  "queue": "fifo",
+  "reference_block": 2048,
+  "reserve_bytes": 6442450944,
+  "residency": "group_child_pinned",
+  "scope_required": true,
+  "tf32": false,
+  "read_concurrency": 64
+}

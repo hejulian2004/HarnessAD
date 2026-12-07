@@ -1,0 +1,7 @@
+{
+  "read_concurrency": 64,
+  "memory_residency": {
+    "minimum_free_bytes": 3221225472,
+    "gpu_restore_bytes": 5368709120
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "activation": "new_detection_execution_only",
+  "allocation": "on_demand_gpu_then_ram",
+  "approximate_search": false,
+  "clear_on_subclass_change": true,
+  "cpu_reserve_bytes": 8589934592,
+  "device": "cuda:0",
+  "max_cache_bytes": 21474836480,
+  "max_cpu_cache_bytes": 68719476736,
+  "physical_gpu_index": 0,
+  "precision": "float32",
+  "protocol": "subclass_gpu_ram_reference_cache_v1",
+  "query_block": 1024,
+  "reference_block": 2048,
+  "reserve_bytes": 3221225472,
+  "residency": "subclass_pinned",
+  "scope_required": true,
+  "tf32": false
+}

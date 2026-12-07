@@ -1,0 +1,1 @@
+Interpret scores within the exact detector and input scope. Use a matching calibrated threshold when available and visually interpret uncalibrated outputs. Treat heatmap colors as display values and compare scores only within a matching score contract.

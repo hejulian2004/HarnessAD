@@ -1,0 +1,6 @@
+{
+  "prepare_workers": 8,
+  "archive_workers": 8,
+  "stream_first_byte_timeout_seconds": 15,
+  "stream_idle_timeout_seconds": 30
+}

@@ -1,0 +1,1 @@
+Review each delivered heatmap against the corresponding original RGB. Accept visual correspondence. Reject only an observed spatial or structural mismatch.

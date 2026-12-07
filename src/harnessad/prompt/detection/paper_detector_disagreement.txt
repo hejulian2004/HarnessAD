@@ -1,0 +1,7 @@
+Autonomous model judgment for original views with conflicting detector votes.
+
+You decide the final normal or anomalous class for each affected view. Use both detectors' high_response_boxes in the initial detector evidence to locate their strongest meaningful responses. Each box is [x1, y1, x2, y2] in original-image pixels. Review the primary hotspot of each heatmap in unaltered RGB crops from the affected original view. If the heatmaps point to different structures, inspect the corresponding regions separately. One close-up can cover overlapping responses at the same structure. If a heatmap has no meaningful candidate box, choose a relevant region from the delivered evidence and explain your choice.
+
+Raw RGB crops are sufficient for localized review. Choose detect_crop only if a new detector forward would provide useful additional evidence. Judge the visible structures in the raw RGB, explain how they support your conclusion, and report confidence and any remaining uncertainty. The candidate boxes guide inspection. Report final anomaly boxes for the regions supported by the actual visual evidence.
+
+If you decide anomalous, select the eligible full-image heatmap whose responses best match the location and extent of the anomaly regions confirmed in the raw RGB crops. Choose by visual fit regardless of image_score.

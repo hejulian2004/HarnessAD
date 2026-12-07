@@ -1,0 +1,11 @@
+{
+  "system": "Ground the inspection in the registered original images.",
+  "skills": "Use the frozen expert skills when their applicability conditions hold.",
+  "memory": "Use category-matched normal references as comparison, and ground each admission in the current predicted view.",
+  "decision": "Reconcile detector disagreement with visible structure and the accepted evidence for each view.",
+  "routing": "Choose among the registered detectors based on the current evidence and their visible availability.",
+  "execution": "Check the returned resource and coordinate frame. Report tool errors and distinguish missing evidence from a negative detection.",
+  "loop": "Continue only while additional observations can resolve a concrete uncertainty.",
+  "context": "Retain the image and heatmap identifiers needed to trace the final diagnosis.",
+  "tools": "Use only tool arguments defined by the registered contracts."
+}

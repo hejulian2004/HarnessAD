@@ -1,0 +1,5 @@
+{
+  "max_inflight": 14,
+  "max_queued": 8,
+  "mode": "fixed"
+}

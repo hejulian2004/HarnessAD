@@ -1,0 +1,1 @@
+{"component": "memory", "parent": null, "settings": {"instruction": "Use category-matched normal references as comparison, and ground each admission in the current predicted view.", "normal_confidence_threshold": 0.9}, "version": "v1"}

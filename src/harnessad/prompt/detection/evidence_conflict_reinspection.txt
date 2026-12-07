@@ -1,0 +1,1 @@
+Localize the actual RGB conflict, run a fresh detector forward on the relevant crop and review its overlay before submitting conflicting decisions.

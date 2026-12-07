@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "protocol": "adaptation",
+  "target_categories": [],
+  "max_turns": 24,
+  "max_tool_calls": 24,
+  "api": {
+    "model": "deepseek-v4.1-flash",
+    "format": "responses",
+    "reasoning_effort": "low",
+    "key_env": "HARNESSAD_API_KEY",
+    "base_url_env": "HARNESSAD_API_BASE_URL",
+    "timeout": 180,
+    "retries": 0,
+    "max_tokens": null,
+    "temperature": null,
+    "input_cny_per_million": null,
+    "cached_input_cny_per_million": null,
+    "output_cny_per_million": null,
+    "extra_body": {}
+  },
+  "budget": {
+    "limit_cny": null,
+    "allow_unpriced_campaign": false
+  },
+  "assets": {},
+  "online_reference_bank": {
+    "enabled": false
+  }
+}
